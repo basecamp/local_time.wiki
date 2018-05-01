@@ -23,6 +23,7 @@ In order to translate the strings into spanish, you can just paste this snippet 
       formats: { default: "%B %e, %Y at %l:%M%P %Z" } 
     } 
   };
-Then in the same file set your locale to `es`:
+```
+Then in the same file, set your locale to `es`
 
 `LocalTime.config.locale = "es";`
